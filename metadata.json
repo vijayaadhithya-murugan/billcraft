@@ -1,0 +1,8 @@
+{
+  "name": "BillCraft",
+  "description": "Professional Billing and Inventory Management System with Excel import/export and printable invoices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
