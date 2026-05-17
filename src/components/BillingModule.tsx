@@ -165,7 +165,7 @@ export function BillingModule() {
                             <p className="text-xs text-muted-foreground">{item.itemCode}</p>
                           </div>
                           <div className="flex items-center gap-4">
-                            <p className="font-bold text-primary">${item.price.toFixed(2)}</p>
+                            <p className="font-bold text-primary">₹{item.price.toFixed(2)}</p>
                             <Button size="sm" variant="outline" className="rounded-full w-8 h-8 p-0">
                               <Plus className="w-4 h-4" />
                             </Button>
@@ -220,8 +220,8 @@ export function BillingModule() {
                             </Button>
                           </div>
                         </TableCell>
-                        <TableCell className="text-right font-mono">${item.price.toFixed(2)}</TableCell>
-                        <TableCell className="text-right font-bold">${item.subtotal.toFixed(2)}</TableCell>
+                        <TableCell className="text-right font-mono">₹{item.price.toFixed(2)}</TableCell>
+                        <TableCell className="text-right font-bold">₹{item.subtotal.toFixed(2)}</TableCell>
                         <TableCell>
                           <Button 
                             variant="ghost" 
@@ -261,7 +261,7 @@ export function BillingModule() {
           <CardContent className="space-y-4">
             <div className="flex items-center justify-between text-sm">
               <span className="text-muted-foreground">Subtotal</span>
-              <span className="font-medium">${totals.subtotal.toFixed(2)}</span>
+              <span className="font-medium">₹{totals.subtotal.toFixed(2)}</span>
             </div>
             
             <div className="space-y-2">
@@ -270,7 +270,7 @@ export function BillingModule() {
                   Tax (%)
                 </span>
                 <span className="font-medium text-destructive">
-                  +${totals.taxAmount.toFixed(2)}
+                  +₹{totals.taxAmount.toFixed(2)}
                 </span>
               </div>
               <Input 
@@ -285,7 +285,7 @@ export function BillingModule() {
               <div className="flex items-center justify-between text-sm">
                 <span className="text-muted-foreground">Discount (%)</span>
                 <span className="font-medium text-emerald-500">
-                  -${totals.discountAmount.toFixed(2)}
+                  -₹{totals.discountAmount.toFixed(2)}
                 </span>
               </div>
               <Input 
@@ -299,7 +299,7 @@ export function BillingModule() {
             <Separator />
             <div className="flex items-center justify-between text-lg font-bold">
               <span>Total Amount</span>
-              <span className="text-primary text-2xl font-mono">${totals.totalAmount.toFixed(2)}</span>
+              <span className="text-primary text-2xl font-mono">₹{totals.totalAmount.toFixed(2)}</span>
             </div>
           </CardContent>
           <CardFooter className="flex flex-col gap-3">
@@ -370,20 +370,20 @@ export function BillingModule() {
               <div className="w-64 space-y-3">
                 <div className="flex justify-between text-sm">
                   <span className="opacity-70 font-medium">Subtotal</span>
-                  <span className="font-bold">${totals.subtotal.toFixed(2)}</span>
+                  <span className="font-bold">₹{totals.subtotal.toFixed(2)}</span>
                 </div>
                 <div className="flex justify-between text-sm">
                   <span className="opacity-70 font-medium">Tax ({tax}%)</span>
-                  <span className="font-bold text-rose-600">+${totals.taxAmount.toFixed(2)}</span>
+                  <span className="font-bold text-rose-600">+₹{totals.taxAmount.toFixed(2)}</span>
                 </div>
                 <div className="flex justify-between text-sm">
                   <span className="opacity-70 font-medium">Discount ({discount}%)</span>
-                  <span className="font-bold text-emerald-600">-${totals.discountAmount.toFixed(2)}</span>
+                  <span className="font-bold text-emerald-600">-₹{totals.discountAmount.toFixed(2)}</span>
                 </div>
                 <Separator className="bg-black my-2" />
                 <div className="flex justify-between text-xl font-black italic">
                   <span>GROSS TOTAL</span>
-                  <span>${totals.totalAmount.toFixed(2)}</span>
+                  <span>₹{totals.totalAmount.toFixed(2)}</span>
                 </div>
               </div>
             </div>

@@ -152,7 +152,7 @@ export function BillHistory() {
                           {bill.items.length} items
                         </Badge>
                       </TableCell>
-                      <TableCell className="font-bold text-lg font-mono">${bill.totalAmount.toFixed(2)}</TableCell>
+                      <TableCell className="font-bold text-lg font-mono">₹{bill.totalAmount.toFixed(2)}</TableCell>
                       <TableCell className="text-right">
                         <div className="flex justify-end gap-1">
                           <Button variant="ghost" size="icon" onClick={(e) => { e.stopPropagation(); setSelectedBill(bill); }}>
@@ -250,8 +250,8 @@ export function BillHistory() {
                               <div className="text-[10px] text-muted-foreground">{item.itemCode}</div>
                             </TableCell>
                             <TableCell className="text-center font-mono">{item.quantity}</TableCell>
-                            <TableCell className="text-right font-mono">${item.price.toFixed(2)}</TableCell>
-                            <TableCell className="text-right font-bold font-mono">${item.subtotal.toFixed(2)}</TableCell>
+                            <TableCell className="text-right font-mono">₹{item.price.toFixed(2)}</TableCell>
+                            <TableCell className="text-right font-bold font-mono">₹{item.subtotal.toFixed(2)}</TableCell>
                           </TableRow>
                         ))}
                       </TableBody>
@@ -263,20 +263,20 @@ export function BillHistory() {
                   <div className="w-full sm:w-72 space-y-3">
                     <div className="flex justify-between text-sm">
                       <span className="text-muted-foreground">Subtotal</span>
-                      <span className="font-medium">${selectedBill.subtotal.toFixed(2)}</span>
+                      <span className="font-medium">₹{selectedBill.subtotal.toFixed(2)}</span>
                     </div>
                     <div className="flex justify-between text-sm">
                       <span className="text-muted-foreground">Tax ({selectedBill.tax}%)</span>
-                      <span className="font-medium text-rose-500">+${selectedBill.taxAmount.toFixed(2)}</span>
+                      <span className="font-medium text-rose-500">+₹{selectedBill.taxAmount.toFixed(2)}</span>
                     </div>
                     <div className="flex justify-between text-sm">
                       <span className="text-muted-foreground">Discount ({selectedBill.discount}%)</span>
-                      <span className="font-medium text-emerald-500">-${selectedBill.discountAmount.toFixed(2)}</span>
+                      <span className="font-medium text-emerald-500">-₹{selectedBill.discountAmount.toFixed(2)}</span>
                     </div>
                     <Separator />
                     <div className="flex justify-between text-xl font-black italic">
                       <span>GROSS TOTAL</span>
-                      <span className="text-primary font-mono">${selectedBill.totalAmount.toFixed(2)}</span>
+                      <span className="text-primary font-mono">₹{selectedBill.totalAmount.toFixed(2)}</span>
                     </div>
                   </div>
                 </div>

@@ -258,7 +258,7 @@ export function MenuManagement() {
                     <TableRow key={item.id} component={motion.tr} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
                       <TableCell className="font-medium">{item.itemCode}</TableCell>
                       <TableCell>{item.itemName}</TableCell>
-                      <TableCell>${item.price.toFixed(2)}</TableCell>
+                      <TableCell>₹{item.price.toFixed(2)}</TableCell>
                       <TableCell className="text-muted-foreground italic">{item.remarks || '-'}</TableCell>
                       <TableCell className="text-right">
                         <DropdownMenu>

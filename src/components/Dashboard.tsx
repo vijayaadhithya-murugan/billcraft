@@ -40,7 +40,7 @@ export function Dashboard() {
   const stats = [
     { 
       label: 'Total Sales', 
-      value: `$${totalSales.toLocaleString()}`, 
+      value: `₹${totalSales.toLocaleString()}`, 
       icon: TrendingUp, 
       color: 'text-emerald-500', 
       bg: 'bg-emerald-500/10',
@@ -58,7 +58,7 @@ export function Dashboard() {
     },
     { 
       label: 'Today Sales', 
-      value: `$${todaySales.toLocaleString()}`, 
+      value: `₹${todaySales.toLocaleString()}`, 
       icon: ArrowUpRight, 
       color: 'text-amber-500', 
       bg: 'bg-amber-500/10',
@@ -180,7 +180,7 @@ export function Dashboard() {
                       <p className="text-xs text-muted-foreground">{bill.date}</p>
                     </div>
                   </div>
-                  <p className="text-sm font-bold">${bill.totalAmount.toFixed(2)}</p>
+                  <p className="text-sm font-bold">₹{bill.totalAmount.toFixed(2)}</p>
                 </div>
               ))}
               {bills.length === 0 && (
